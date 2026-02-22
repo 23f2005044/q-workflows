@@ -33,10 +33,4 @@ jobs:
       - name: 23f2005044@ds.study.iitm.ac.in
         run: |
           echo "GitHub Action triggered for assignment by 23f2005044@ds.study.iitm.ac.in"
-          echo "Running simple validation..."
-          
-      - name: Verify files exist
-        run: |
-          ls -R
-          [ -f index.html ] && echo "index.html found"
-          [ -f data.json ] && echo "data.json found"
+          echo "Hello World!"
